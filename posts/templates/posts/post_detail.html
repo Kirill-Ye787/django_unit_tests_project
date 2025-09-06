@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ post.title }}</h1>
+<p>{{ post.body }}</p>
+{% if request.user.id == post.author_id %}
+  <p><a href="{% url 'posts:update' pk=post.id %}">Edit</a></p>
+{% endif %}
+<p><a href="{% url 'posts:list' %}">Back</a></p>
+{% endblock %}

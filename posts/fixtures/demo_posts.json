@@ -1,0 +1,52 @@
+[
+  {
+    "model": "posts.post",
+    "pk": 1,
+    "fields": {
+      "title": "Fx Post 1",
+      "body": "Fx Body 1",
+      "author": null,
+      "created": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "posts.post",
+    "pk": 2,
+    "fields": {
+      "title": "Fx Post 2",
+      "body": "Fx Body 2",
+      "author": null,
+      "created": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "posts.post",
+    "pk": 3,
+    "fields": {
+      "title": "Fx Post 3",
+      "body": "Fx Body 3",
+      "author": null,
+      "created": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "posts.post",
+    "pk": 4,
+    "fields": {
+      "title": "Fx Post 4",
+      "body": "Fx Body 4",
+      "author": null,
+      "created": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "posts.post",
+    "pk": 5,
+    "fields": {
+      "title": "Fx Post 5",
+      "body": "Fx Body 5",
+      "author": null,
+      "created": "2024-01-01T00:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Posts</h1>
+<p><a href="{% url 'posts:create' %}">Create post</a></p>
+<ul>
+  {% for p in posts %}
+    <li><a href="{% url 'posts:detail' pk=p.id %}">{{ p.title }}</a></li>
+  {% empty %}
+    <li>No posts yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
